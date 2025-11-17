@@ -1,0 +1,129 @@
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background-color: #f2f2f2;
+  padding: 25px 10px;
+}
+
+header .subtitle {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Navigation */
+nav {
+  background-color: #0066ff;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Candidates Grid */
+.candidates-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.candidate {
+  width: 200px;
+  text-align: center;
+  background-color: #fefefe;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.candidate:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.candidate img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Candidate info */
+.name {
+  font-size: 1.1rem;
+  margin: 10px 0 5px;
+}
+
+.party.democrat { color: #0066ff; font-weight: bold; }
+.party.republican { color: #ff0000; font-weight: bold; }
+.party.other { color: #ffcc00; font-weight: bold; }
+
+.votes {
+  margin-top: 5px;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #f2f2f2;
+}
+
+footer a {
+  color: #0066ff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 600px) {
+  .candidates-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}
